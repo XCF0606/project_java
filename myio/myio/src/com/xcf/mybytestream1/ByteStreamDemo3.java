@@ -1,6 +1,5 @@
-package com.xcf.mybytestream;
+package com.xcf.mybytestream1;
 
-import java.io.FileNotFoundException;
 import java.io.FileOutputStream;
 import java.io.IOException;
 
